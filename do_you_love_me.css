@@ -53,7 +53,10 @@ body {
   font-family: "Poppins", sans-serif;
   font-size: 18px;
   cursor: pointer;
-  transition: all 0.3s ease;
+  /* Focus transitions on properties you actually change */
+  transition: left 0.25s ease, top 0.25s ease,
+              background-color 0.3s ease, transform 0.3s ease,
+              box-shadow 0.3s ease;
   background-color: #ff6b81;
   color: white;
   transform: scale(1.05);
@@ -415,3 +418,4 @@ body {
     border-color: rgb(228, 228, 228);
   }
 }
+
